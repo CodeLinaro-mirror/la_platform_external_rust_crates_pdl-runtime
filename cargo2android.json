@@ -1,6 +1,0 @@
-{
-  "device": true,
-  "min-sdk-version": "33",
-  "run": true,
-  "tests": true
-}
