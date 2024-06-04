@@ -12,7 +12,7 @@
 [package]
 edition = "2021"
 name = "pdl-runtime"
-version = "0.2.3"
+version = "0.3.0"
 authors = [
     "Henri Chataing <henrichataing@google.com>",
     "David de Jesus Duarte <licorne@google.com>",

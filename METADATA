@@ -8,13 +8,13 @@ third_party {
   license_type: NOTICE
   last_upgrade_date {
     year: 2024
-    month: 2
-    day: 5
+    month: 5
+    day: 29
   }
   identifier {
     type: "crates.io"
-    value: "https://static.crates.io/crates/pdl-runtime/pdl-runtime-0.2.3.crate"
-    version: "0.2.2"
+    value: "https://static.crates.io/crates/pdl-runtime/pdl-runtime-0.3.0.crate"
+    version: "0.3.0"
   }
   identifier {
     type: "Archive"
